@@ -653,6 +653,15 @@ func TestGraphMarshalJSON(t *testing.T) {
 			want: `{"type":"query","query":"up{}","legend":"{{instance}}"}`,
 		},
 		{
+			g: Graph{
+				Type:      "query",
+				Query:     "up{}",
+				Legend:    "{{instance}}",
+				IsStacked: true,
+			},
+			want: `{"type":"query","isStacked":true,"query":"up{}","legend":"{{instance}}"}`,
+		},
+		{
 			g:    Graph{},
 			want: "null",
 		},
