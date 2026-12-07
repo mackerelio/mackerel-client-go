@@ -175,7 +175,7 @@ type graphQuery struct {
 	Name         string `json:"-"`
 	HostID       string `json:"-"`
 	RoleFullName string `json:"-"`
-	IsStacked    bool   `json:"-"`
+	IsStacked    bool   `json:"isStacked,omitempty"`
 	ServiceName  string `json:"-"`
 	Expression   string `json:"-"`
 	Query        string `json:"query"`
